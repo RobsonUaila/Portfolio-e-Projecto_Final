@@ -1,0 +1,133 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mozilla+Text:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+	background-color: #031716;
+	color: #f0f0f0; 
+	font-family: sans-serif;
+	line-height: 1.6;
+}
+
+
+.collapse-btn{
+	display:inline-block;
+	background:#0A7075;
+	color:#fff;
+	border:none;
+	padding:8px 12px;
+	border-radius:6px;
+	cursor:pointer;
+	font-weight:600;
+	margin-bottom:8px;
+	transition: background-color 0.3s ease;
+}
+
+.collapse-btn:hover{
+	background:#0C969C;
+}
+
+.collapse-btn[aria-expanded="true"]{
+	background:#0C969C;
+}
+
+.collapse-content{
+	overflow:hidden;
+	transition: max-height 0.35s ease, padding 0.25s ease;
+	max-height:0;
+	padding:0 0;
+	background-color: #032F30;
+	border-radius: 6px;
+}
+
+.collapse-content p{
+	margin: 0;
+	padding: 12px;
+}
+
+.collapse-content.collapsed{ 
+	max-height:0;
+	padding:0 0;
+}
+
+.aula-item{
+    margin: 15px 0;
+	padding: 1px;
+	display: grid;
+  grid-column: auto;
+}
+
+
+.sobre-box{margin:8px 0}
+.Foto{max-width:200px;border-radius:8px}
+
+
+.navbar {
+
+	padding: 1rem 0;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar ul {
+	list-style-type: none; 
+	margin: 0;
+	padding: 0;
+	display: flex; 
+	justify-content: center; 
+	gap: 15px; 
+}
+
+.navbar a {
+	text-decoration: none; 
+	color: #f0f0f0;
+	background-color: #0A7075; 
+	padding: 10px 20px;
+	border-radius: 6px;
+	font-weight: 600;
+	transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+	background-color: #0C969C; 
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+    text-align: center; 
+    padding: 40px 20px; 
+}
+.container h1 {
+    font-size: 17px; 
+  
+}
+.container .Foto{
+    max-width: 250px;
+    border-radius: 50px;
+}
+
+.section{
+    background-color: #0A7075;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+}
+
+a{
+    text-align: center;
+    text-decoration: none;
+    color:#0C969C;
+    padding: 10px;
+    background-color: #0A7075;
+    border-radius: 6px;
+    font-weight: 600;
+    margin: 10px;
+    margin-bottom: auto;;
+}
+
+a:hover{
+    color:#0A7075;
+    background-color: #0C969C20;
+}

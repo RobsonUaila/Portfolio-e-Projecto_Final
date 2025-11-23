@@ -1,0 +1,32 @@
+
+h1{
+ color: rgb(171, 226, 43);
+ text-align: center;
+  font-size: 20px;
+  font-style: italic;
+  border: 15px solid black;
+  border-radius: 20px; /*colocar as border meio arrendondadas*/
+  background-color: blue;
+  padding-top: 20px;
+  padding-bottom: 20px; 
+
+}
+body{
+    background-color: grey;
+}
+.botao{
+    margin-left: 30%;
+    background-color: purple;
+    color: red;
+    padding: 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.botao:hover{
+    background-color: blue;
+
+}
+p{
+    padding-bottom: 20px;
+}
